@@ -1,0 +1,223 @@
+/* Reset and global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f7fd;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Header and Footer */
+header, footer {
+  background-color: #793975;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Blog Container */
+.blog-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* Blog Card */
+.blog-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.blog-card:hover {
+  transform: scale(1.03);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.blog-card h2 {
+  padding: 10px;
+  color: hwb(206 5% 53%);
+}
+
+.blog-card p {
+  padding: 0 10px 15px;
+  font-size: 14px;
+}
+
+.blog-card a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+  padding: 1em;
+}
+
+/* Read More Button */
+.read-more-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 0.5em 1em;
+  background-color: #793975;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.read-more-btn:hover {
+  background-color: lab(29.62% 49.58 -31.16);
+}
+
+/* Read More Content */
+.read-more-content {
+  display: none;
+  margin-top: 15px;
+}
+
+.read-more-content.visible {
+  display: block;
+}
+
+.read-more-content img {
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.btn {
+  background-color: lab(34.02% 36.02 -25.51);
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  margin: 8px 5px 0;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: hsl(301, 82%, 28%);
+}
+
+/* Detail Page */
+.detail-container {
+  max-width: 700px;
+  margin: 2em auto;
+  background: white;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.detail-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 1em;
+}
+
+.book-info {
+  font-size: 1rem;
+  margin-bottom: 1em;
+}
+
+.description p {
+  margin-bottom: 0.8em;
+  line-height: 1.6;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 1.5em;
+  color: #793975;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .blog-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .blog-card {
+    width: 90%;
+  }
+}
+.detail-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 1em;
+}
+
+.detail-container {
+  max-width: 700px;
+  margin: 2em auto;
+  padding: 2em;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.buy-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #793975;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.buy-btn:hover {
+  background-color: #a264aa;
+}
+
+
+
+
